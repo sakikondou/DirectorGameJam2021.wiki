@@ -1,1 +1,1 @@
-#  Welcome to the DirectorGameJam2021 wiki!
+Welcome to the DirectorGameJam2021 wiki!
